@@ -54,6 +54,7 @@ export default function About() {
               <ul className="list-none pl-0 flex flex-col gap-1.5 mt-2">
                 <li className="relative pl-[14px]"><span className="absolute left-0 text-accent-dim">▹</span> Anchor — CDC (Career Development Cell)</li>
                 <li className="relative pl-[14px]"><span className="absolute left-0 text-accent-dim">▹</span> Team Technical — PU AI Society</li>
+                <li className="relative pl-[14px]"><span className="absolute left-0 text-accent-dim">▹</span> Team Finance — PU Projections '24</li>
                 <li className="relative pl-[14px]"><span className="absolute left-0 text-accent-dim">▹</span> Hackathon: PUCodeHackathon 2.0</li>
               </ul>
             </div>
