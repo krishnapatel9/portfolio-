@@ -13,13 +13,13 @@ export default function About() {
       <div className="grid grid-cols-1 md:grid-cols-[1.3fr_1fr] gap-[50px] mt-10">
         <div className="about-text">
           <p className="text-[15.5px] text-text-dim mb-[18px] max-w-[520px]">
-            Final-year <b className="text-text font-semibold">Computer Science</b> student at <b className="text-text font-semibold">Parul University</b> (CPI 8.21, graduating 2026), working at the intersection of <span className="text-accent">backend engineering and AI-native development</span>.
+            <b className="text-text font-semibold">Computer Science</b> graduate from <b className="text-text font-semibold">Parul University</b> (CPI 8.21, 2026), now a <b className="text-text font-semibold">Software Developer at DecaCorpus</b>, focused on <span className="text-accent">system design, full-stack engineering and AI</span>.
           </p>
           <p className="text-[15.5px] text-text-dim mb-[18px] max-w-[520px]">
-            I've shipped <b className="text-text font-semibold">GitLab CI/CD pipelines with self-hosted runners</b> in production, built <b className="text-text font-semibold">AI agent orchestration</b> for an enterprise operations platform, and developed multimodal AI tools combining speech, vision, and language models end-to-end.
+            I build <b className="text-text font-semibold">multi-tenant backends</b>, event-driven and pipeline-based systems, and secure APIs — mainly in Python (FastAPI), TypeScript (Node.js) and PostgreSQL — with React/Next.js interfaces, automated tests and CI/CD.
           </p>
           <p className="text-[15.5px] text-text-dim mb-[18px] max-w-[520px]">
-            I lean on AI coding assistants to prototype fast without cutting corners — comfortable picking up new tools quickly in cross-functional, fast-paced teams.
+            On the AI side I work on <b className="text-text font-semibold">LLM-powered applications</b> — agent orchestration, RAG, prompt engineering and multimodal models — and on the data side I clean, analyse and model data with SQL, Pandas and Scikit-learn to turn it into clear findings and dashboards.
           </p>
 
           <div className="bg-panel border border-panel-border rounded-lg p-6 mt-8">
@@ -32,17 +32,17 @@ export default function About() {
         <div className="flex flex-col gap-5">
           <div className="bg-panel border border-panel-border rounded-lg p-6 transition-all duration-200 hover:-translate-y-1 hover:border-accent-dim">
             <div className="font-disp font-semibold text-[16.5px] text-text mb-2">Ships in production</div>
-            <div className="text-[14.5px] text-text-dim leading-[1.6]">CI/CD pipelines, SSO, and agent orchestration built for a live enterprise operations platform — not demos.</div>
+            <div className="text-[14.5px] text-text-dim leading-[1.6]">Company website, a live real-time app (Timebox), GitLab CI/CD, Keycloak and Vault for an enterprise platform — not just demos.</div>
           </div>
-          
+
           <div className="bg-panel border border-panel-border rounded-lg p-6 transition-all duration-200 hover:-translate-y-1 hover:border-accent-dim">
-            <div className="font-disp font-semibold text-[16.5px] text-text mb-2">AI-native workflow</div>
-            <div className="text-[14.5px] text-text-dim leading-[1.6]">Uses AI coding assistants to prototype quickly while keeping code quality and scalability intact.</div>
+            <div className="font-disp font-semibold text-[16.5px] text-text mb-2">Tested & designed</div>
+            <div className="text-[14.5px] text-text-dim leading-[1.6]">RBAC, multi-tenancy, state machines and hash-chained audit logs, covered by pytest and Playwright suites on CI.</div>
           </div>
-          
+
           <div className="bg-panel border border-panel-border rounded-lg p-6 transition-all duration-200 hover:-translate-y-1 hover:border-accent-dim">
-            <div className="font-disp font-semibold text-[16.5px] text-text mb-2">Full-stack range</div>
-            <div className="text-[14.5px] text-text-dim leading-[1.6]">Comfortable from Node.js/TypeScript APIs down to Python ML pipelines and infra automation.</div>
+            <div className="font-disp font-semibold text-[16.5px] text-text mb-2">Full-stack, AI & data range</div>
+            <div className="text-[14.5px] text-text-dim leading-[1.6]">Comfortable from React UIs and FastAPI/Node.js APIs to LLM pipelines, ML models and SQL analytics.</div>
           </div>
           
           <div className="border border-accent-dim bg-[rgba(34,211,238,0.02)] rounded-lg p-6 transition-all duration-200 hover:-translate-y-1">
@@ -54,7 +54,6 @@ export default function About() {
               <ul className="list-none pl-0 flex flex-col gap-1.5 mt-2">
                 <li className="relative pl-[14px]"><span className="absolute left-0 text-accent-dim">▹</span> Anchor — CDC (Career Development Cell)</li>
                 <li className="relative pl-[14px]"><span className="absolute left-0 text-accent-dim">▹</span> Team Technical — PU AI Society</li>
-                <li className="relative pl-[14px]"><span className="absolute left-0 text-accent-dim">▹</span> Team Finance — PU Projections '24</li>
                 <li className="relative pl-[14px]"><span className="absolute left-0 text-accent-dim">▹</span> Hackathon: PUCodeHackathon 2.0</li>
               </ul>
             </div>

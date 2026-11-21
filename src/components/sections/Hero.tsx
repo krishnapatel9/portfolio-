@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { siteConfig } from "@/data/siteConfig";
 
-const roles = ["Backend Engineer", "AI-Native Developer", "Software Developer"];
+const roles = ["Software Development Engineer", "Full-Stack Developer", "AI Developer", "Data Analyst"];
 
 export default function Hero() {
   const [roleText, setRoleText] = useState("");
@@ -13,7 +13,7 @@ export default function Hero() {
     setIsClient(true);
     const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     if (motionQuery.matches) {
-      setRoleText("Backend Engineer \u00B7 AI-Native Developer \u00B7 Software Developer");
+      setRoleText(roles.join(" \u00B7 "));
       return;
     }
 
@@ -63,11 +63,11 @@ export default function Hero() {
 
         <div className="inline-flex items-center gap-2 font-mono text-[12px] text-green border border-[rgba(74,222,128,0.3)] bg-[rgba(74,222,128,0.06)] px-[14px] py-[6px] rounded-[20px] mb-[28px]">
           <span className="w-1.5 h-1.5 rounded-full bg-green animate-[pulse_2s_infinite]"></span>
-          {siteConfig.internships} internships &middot; {siteConfig.shippedSystems} shipped systems &middot; {siteConfig.cpi} CPI
+          {siteConfig.currentRole} &middot; {siteConfig.internships} internships &middot; {siteConfig.cpi} CPI
         </div>
 
         <p className="text-[16px] text-text-dim max-w-[480px] mb-[36px] leading-[1.6]">
-          I build <b>backend services and AI-native systems</b> — Node.js/TypeScript APIs, Python automation, and agent orchestration pipelines that ship to production.
+          I build <b>production web apps, secure backends and LLM-powered systems</b> — multi-tenant FastAPI and Node.js APIs, React/Next.js interfaces, AI agent pipelines and data models, backed by automated tests and CI/CD.
         </p>
 
         <div className="flex flex-wrap gap-[14px] mb-[36px]">
@@ -107,9 +107,10 @@ export default function Hero() {
           
           <div><span className="text-green">$</span> <span className="text-text">cat focus.txt</span></div>
           <div>
-            <span className="text-text-faint">backend:</span> <span className="text-text">Node.js · TypeScript · FastAPI</span><br />
-            <span className="text-text-faint">ai:</span> <span className="text-text">RAG · Agents · Vector DBs</span><br />
-            <span className="text-text-faint">devops:</span> <span className="text-text">Docker · GitLab CI/CD · AWS</span>
+            <span className="text-text-faint">backend:</span> <span className="text-text">FastAPI · Node.js · PostgreSQL</span><br />
+            <span className="text-text-faint">frontend:</span> <span className="text-text">React · Next.js · Tailwind</span><br />
+            <span className="text-text-faint">ai:</span> <span className="text-text">LLMs · Agents · RAG</span><br />
+            <span className="text-text-faint">data:</span> <span className="text-text">SQL · Pandas · Scikit-learn</span>
           </div>
         </div>
       </div>

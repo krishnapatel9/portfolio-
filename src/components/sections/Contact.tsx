@@ -1,6 +1,13 @@
 import { siteConfig } from "@/data/siteConfig";
 import Icon from "@/components/ui/Icon";
 
+const resumes = [
+  { label: "SDE CV", file: "Krishna_Patel_SDE.pdf" },
+  { label: "Full-Stack CV", file: "Krishna_Patel_Full_Stack.pdf" },
+  { label: "AI CV", file: "Krishna_Patel_AI_Developer.pdf" },
+  { label: "Data Analyst CV", file: "Krishna_Patel_Data_Analyst.pdf" }
+];
+
 export default function Contact() {
   return (
     <section id="contact" className="pt-24 pb-16">
@@ -38,21 +45,15 @@ export default function Contact() {
         <div className="md:col-span-2 mt-1.5 bg-gradient-to-br from-[rgba(255,179,0,0.08)] to-transparent border border-accent-dim rounded-lg p-7 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="font-disp font-semibold text-[17px] text-text mb-1">Open to Opportunities</div>
-            <div className="text-[13.5px] text-text-dim">Actively interviewing for Software Engineer and AI Developer roles.</div>
+            <div className="text-[13.5px] text-text-dim">Open to Software Engineer, Full-Stack, AI Developer and Data Analyst roles.</div>
           </div>
           <div className="flex gap-3 flex-wrap">
-            <a href="/Krishna_fsd.pdf" download="Krishna_Patel_FSD_Resume.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-mono text-[13px] font-semibold bg-transparent border border-panel-border text-text px-4 py-2 rounded transition-all duration-200 hover:border-accent hover:text-accent">
-              <Icon name="download" />
-              FSD CV
-            </a>
-            <a href="/kp_resume.pdf" download="Krishna_Patel_SDE_Resume.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-mono text-[13px] font-semibold bg-transparent border border-panel-border text-text px-4 py-2 rounded transition-all duration-200 hover:border-accent hover:text-accent">
-              <Icon name="download" />
-              SDE CV
-            </a>
-            <a href="/AI_KP.pdf" download="Krishna_Patel_AI_Resume.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-mono text-[13px] font-semibold bg-transparent border border-panel-border text-text px-4 py-2 rounded transition-all duration-200 hover:border-accent hover:text-accent">
-              <Icon name="download" />
-              AI CV
-            </a>
+            {resumes.map((cv) => (
+              <a key={cv.file} href={`/${cv.file}`} download={cv.file} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-mono text-[13px] font-semibold bg-transparent border border-panel-border text-text px-4 py-2 rounded transition-all duration-200 hover:border-accent hover:text-accent">
+                <Icon name="download" />
+                {cv.label}
+              </a>
+            ))}
             <a href={`mailto:${siteConfig.email}`} className="inline-block font-mono text-[13px] font-semibold bg-accent text-[#0A0E11] px-4 py-2 rounded transition-all duration-200 hover:bg-[#15b8d3]">
               Say Hello
             </a>

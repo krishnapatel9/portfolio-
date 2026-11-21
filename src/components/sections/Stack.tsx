@@ -5,47 +5,52 @@ export default function Stack() {
     {
       title: "LANGUAGES",
       icon: "{} ",
-      items: ["Python", "TypeScript", "JavaScript", "Java", "C", "SQL"]
+      items: ["Python", "TypeScript", "JavaScript", "SQL", "Java", "C", "HTML5", "CSS3"]
     },
     {
       title: "FRONTEND",
       icon: "◩ ",
-      items: ["React.js", "Next.js", "Vite", "Tailwind CSS", "Supabase"]
+      items: ["React", "Next.js", "Vite", "Tailwind CSS", "React Context API", "Responsive UI/UX"]
     },
     {
       title: "BACKEND & APIs",
       icon: "⚡ ",
-      items: ["Node.js", "FastAPI", "Express.js", "REST APIs", "WebSockets", "API Integrations"]
+      items: ["FastAPI", "Node.js", "Express", "Fastify", "REST APIs", "WebSockets/SSE", "Pydantic", "Swagger/OpenAPI"]
     },
     {
-      title: "AI / GENERATIVE AI",
-      icon: "🧠 ",
-      items: ["LLMs", "Generative AI", "Prompt Engineering", "AI Agent Orchestration", "RAG", "Conversational AI", "AI Workflows", "Hugging Face"]
-    },
-    {
-      title: "MACHINE LEARNING",
-      icon: "📊 ",
-      items: ["PyTorch", "TensorFlow", "Scikit-learn", "NLP", "Computer Vision", "Feature Engineering", "Model Evaluation"]
+      title: "SYSTEM DESIGN",
+      icon: "◈ ",
+      items: ["REST API Design", "Multi-tenancy", "RBAC", "Event Sourcing", "State Machines", "Audit Logging", "Strategy Pattern"]
     },
     {
       title: "DATABASES",
       icon: "🗄️ ",
-      items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Chroma", "SQLAlchemy", "Prisma"]
+      items: ["PostgreSQL", "MySQL", "SQLite", "Supabase", "Redis", "Chroma", "SQLAlchemy", "Prisma", "Drizzle"]
     },
     {
-      title: "CLOUD / DEVOPS",
-      icon: "☁️ ",
-      items: ["AWS", "Docker", "Git", "GitLab CI/CD", "Self-hosted Runners", "SSH Deployments"]
+      title: "GENERATIVE AI",
+      icon: "🧠 ",
+      items: ["LLMs", "AI Agents & Orchestration", "Prompt Engineering", "LangChain", "LangGraph", "RAG", "Embeddings", "Gemini", "Hugging Face"]
     },
     {
-      title: "SECURITY / ENTERPRISE",
+      title: "ML / DL",
+      icon: "🤖 ",
+      items: ["PyTorch", "TensorFlow", "Scikit-learn", "Transformers", "YOLOv8", "OpenCV", "Whisper", "BLIP"]
+    },
+    {
+      title: "DATA ANALYSIS",
+      icon: "📊 ",
+      items: ["Pandas", "NumPy", "Excel", "Power BI (basic)", "Google Sheets", "Matplotlib", "Seaborn", "Streamlit", "Jupyter", "EDA", "Regression", "Classification", "Clustering", "Forecasting"]
+    },
+    {
+      title: "DEVOPS & SECURITY",
       icon: "🔐 ",
-      items: ["JWT", "Keycloak", "SSO", "RBAC", "Vault", "Secure API Integrations"]
+      items: ["Docker", "GitLab CI/CD", "GitHub Actions", "Pytest", "Playwright", "JWT", "OAuth 2.0", "Keycloak", "Vault", "Vercel", "Render", "Git"]
     },
     {
-      title: "AUTOMATION",
+      title: "CORE CS",
       icon: "⚙️ ",
-      items: ["Workflow Automation", "Cron Jobs", "Programmatic SEO", "Third-party Integrations", "Enterprise Integrations"]
+      items: ["DSA", "OOP", "DBMS", "OS"]
     },
     {
       title: "CERTIFICATIONS",
@@ -68,7 +73,7 @@ export default function Stack() {
         What I Work With
       </h2>
       <p className="text-[15px] text-text-dim max-w-[560px] mb-[50px]">
-        Tools and technologies across backend engineering, AI development, and infrastructure.
+        Tools and technologies across full-stack engineering, system design, AI development, data analysis and DevOps.
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">

@@ -1,4 +1,5 @@
 import { experience } from "@/data/experience";
+import Icon from "@/components/ui/Icon";
 
 export default function Experience() {
   return (
@@ -10,7 +11,7 @@ export default function Experience() {
         Experience
       </h2>
       <p className="text-text-dim text-[15px] mb-12 max-w-[500px]">
-        Hands-on internships across AI/ML engineering, backend infrastructure, and enterprise integrations.
+        Full-time software development plus internships across AI/ML engineering, DevOps and enterprise integrations.
       </p>
 
       <div className="flex flex-col gap-10">
@@ -33,6 +34,16 @@ export default function Experience() {
                   </li>
                 ))}
               </ul>
+              {job.links && job.links.length > 0 && (
+                <div className="flex flex-wrap gap-2 mt-4">
+                  {job.links.map((link) => (
+                    <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-mono text-[12px] text-text-dim border border-panel-border bg-[#0d1216] px-3 py-1.5 rounded transition-all duration-200 hover:text-text hover:border-accent">
+                      <Icon name="external" />
+                      {link.name}
+                    </a>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
         ))}

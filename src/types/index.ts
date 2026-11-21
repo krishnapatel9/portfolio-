@@ -5,8 +5,10 @@ export interface SiteConfig {
   phone?: string;
   github: string;
   linkedin: string;
+  url: string;
   cpi: string;
   gradYear: string;
+  currentRole: string;
   internships: string;
   shippedSystems: string;
 }
@@ -18,6 +20,7 @@ export interface Experience {
   company: string;
   location: string;
   bullets: string[];
+  links?: StackLink[];
 }
 
 export interface Project {
@@ -26,6 +29,7 @@ export interface Project {
   status: string;
   github: string;
   live: string;
+  notebook?: string;
   description: string;
   tags: string[];
 }

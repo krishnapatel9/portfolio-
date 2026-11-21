@@ -11,7 +11,7 @@ export default function Projects() {
         Projects
       </h2>
       <p className="text-text-dim text-[15px] mb-12 max-w-[500px]">
-        Full-stack systems and AI tooling built end-to-end — from data pipeline to deployed interface.
+        Full-stack systems, AI tooling and data-science work built end-to-end — from data pipeline to deployed interface.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -38,6 +38,12 @@ export default function Projects() {
                   <a href={project.live} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-mono text-[12px] text-text-dim border border-panel-border bg-[#0d1216] px-3 py-1.5 rounded transition-all duration-200 hover:text-text hover:border-accent">
                     <Icon name="external" />
                     Live Demo
+                  </a>
+                )}
+                {project.notebook && (
+                  <a href={project.notebook} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-mono text-[12px] text-text-dim border border-panel-border bg-[#0d1216] px-3 py-1.5 rounded transition-all duration-200 hover:text-text hover:border-accent">
+                    <Icon name="external" />
+                    Notebook
                   </a>
                 )}
               </div>

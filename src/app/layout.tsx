@@ -7,28 +7,22 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains-mono" });
 
 export const metadata: Metadata = {
-  title: "Krishna Patel — Backend Engineer & AI-Native Developer",
-  description: "Krishna Patel - Backend Engineer & AI-Native Developer specializing in Node.js, Python, TypeScript, and AI agent orchestration pipelines. Parul University 2026 Grad.",
-  keywords: "Krishna Patel, Software Developer, Backend Engineer, AI/ML, Node.js, Python, TypeScript, Parul University",
+  title: "Krishna Patel — Software Developer (Full-Stack, AI & Data)",
+  description: "Krishna Patel - Software Developer at DecaCorpus building multi-tenant backends, React/Next.js apps, LLM-powered systems and data models with FastAPI, Node.js, TypeScript and PostgreSQL. Parul University 2026 Grad.",
+  keywords: "Krishna Patel, Software Developer, Full-Stack Developer, AI Developer, Data Analyst, FastAPI, Node.js, React, Python, TypeScript, PostgreSQL, Parul University",
   alternates: {
-    canonical: "https://your-domain.com",
+    canonical: "https://krsnaportfolio.vercel.app",
   },
   openGraph: {
     type: "website",
-    url: "https://your-domain.com",
-    title: "Krishna Patel — Backend Engineer & AI-Native Developer",
-    description: "I build backend services and AI-native systems — Node.js/TypeScript APIs, Python automation, and agent orchestration pipelines that ship to production.",
-    images: [
-      {
-        url: "https://your-domain.com/og-image.jpg",
-      },
-    ],
+    url: "https://krsnaportfolio.vercel.app",
+    title: "Krishna Patel — Software Developer (Full-Stack, AI & Data)",
+    description: "I build production web apps, secure backends and LLM-powered systems — FastAPI and Node.js APIs, React/Next.js interfaces, AI agent pipelines and data models.",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Krishna Patel — Backend Engineer & AI-Native Developer",
-    description: "I build backend services and AI-native systems — Node.js/TypeScript APIs, Python automation, and agent orchestration pipelines that ship to production.",
-    images: ["https://your-domain.com/og-image.jpg"],
+    card: "summary",
+    title: "Krishna Patel — Software Developer (Full-Stack, AI & Data)",
+    description: "I build production web apps, secure backends and LLM-powered systems — FastAPI and Node.js APIs, React/Next.js interfaces, AI agent pipelines and data models.",
   },
 };
 
@@ -47,8 +41,8 @@ export default function RootLayout({
               "@context": "https://schema.org/",
               "@type": "Person",
               "name": "Krishna Patel",
-              "url": "https://your-domain.com",
-              "jobTitle": "Backend & AI-Native Developer",
+              "url": "https://krsnaportfolio.vercel.app",
+              "jobTitle": "Software Developer",
               "sameAs": [
                 "https://github.com/krishnapatel9",
                 "https://www.linkedin.com/in/krishna-patel-232544282/"

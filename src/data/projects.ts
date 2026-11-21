@@ -2,48 +2,86 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "verilab",
+    title: "Verilab — Lab-Report Intake & Review System",
+    status: "Shipped",
+    github: "https://github.com/krishnapatel9/VeriLab",
+    live: "",
+    description: "Multi-tenant system with 3-role RBAC (uploader, reviewer, doctor), tenant-scoped queries and a swappable OCR layer (strategy pattern). A tamper-evident SHA-256 hash-chained audit log is written in the same DB transaction as each change, with append-only correction history. Covered by 47 pytest tests and 7 Playwright E2E specs (incl. visual regression) on GitHub Actions; deployed with Docker and a Render Blueprint.",
+    tags: ["FastAPI", "React", "TypeScript", "Vite", "Tailwind CSS", "PostgreSQL", "Pytest", "Playwright"]
+  },
+  {
     id: "leadforge",
-    title: "LeadForge — AI-Powered Lead Generation Platform",
+    title: "LeadForge — AI Lead Generation Platform",
     status: "Shipped",
     github: "https://github.com/krishnapatel9/LeadForge",
     live: "https://lead-forge-azure.vercel.app/",
-    description: "AI-powered lead generation platform. Features AI prompt workflows for lead research and scoring, async SQLAlchemy operations, REST APIs, and a Kanban pipeline. Automatically generates lead intelligence and personalized outreach drafts.",
-    tags: ["FastAPI", "Python", "Next.js", "PostgreSQL", "SQLAlchemy", "Docker", "AI Agents"]
+    description: "Staged pipeline (ingest → dedupe → research → score → outreach) modelled as a lead state machine on a 12-table schema, with a dead-letter table. A central LLM client with versioned prompts, JSON-schema output, retries and anti-hallucination rules generates research briefs and cold emails, feeding an explainable, deterministic 5-factor lead-scoring engine.",
+    tags: ["Python", "FastAPI", "async SQLAlchemy", "PostgreSQL", "Next.js", "Gemini 2.5 Flash", "Docker"]
+  },
+  {
+    id: "docshield",
+    title: "DocShield — Compliance Document Tracker",
+    status: "Shipped",
+    github: "https://github.com/krishnapatel9/compliancedocumenttracker",
+    live: "https://compliancedocumenttracker-frontend-pi.vercel.app/",
+    description: "Document dashboard with CRUD, PDF uploads, JWT auth and Swagger docs. SQL dashboard analytics on PostgreSQL track document status and flag expiring and expired records; shipped as a Dockerized Nginx production build.",
+    tags: ["React", "Node.js", "Express", "Prisma", "PostgreSQL", "SQL", "Docker"]
+  },
+  {
+    id: "video-captioning",
+    title: "Multimodal Video Captioning Tool",
+    status: "Shipped",
+    github: "https://github.com/krishnapatel9/multimodalvideocaptions",
+    live: "",
+    description: "Multi-stage pipeline (audio → speech-to-text → diarization → vision → LLM restyling → SRT) with retry/backoff. Combines speech recognition, speaker diarization, image captioning and object detection into styled SRT subtitles, with quality metrics (audio SNR, blur, readability).",
+    tags: ["Python", "Whisper", "pyannote", "BLIP", "YOLOv8", "Hugging Face", "Gradio"]
   },
   {
     id: "riderescue",
     title: "Ride Rescue — Motor Mechanic Web App",
-    status: "Shipped",
-    github: "[GitHub Repo URL]",
+    status: "Final-Year Project",
+    github: "",
     live: "https://ride-rescue-updated.vercel.app/",
-    description: "Full-stack responsive web application connecting users with verified motor mechanics for real-time roadside assistance. Built with Supabase authentication, real-time location tracking, and transparent pricing.",
-    tags: ["React", "Vite", "Tailwind CSS", "Supabase"]
-  },
-  {
-    id: "compliancetracker",
-    title: "Compliance Document Tracker",
-    status: "Shipped",
-    github: "https://github.com/krishnapatel9/compliancedocumenttracker",
-    live: "",
-    description: "Full-stack compliance document management system. Features PDF uploads, secure JWT authentication, comprehensive RESTful APIs with API documentation, SQL analytics dashboards, automated email reminders via cron scheduling, and Docker deployment.",
-    tags: ["React", "Node.js", "Express", "PostgreSQL", "Prisma", "Docker", "JWT"]
-  },
-  {
-    id: "video-captioning",
-    title: "AI Multimodal Video Captioning Tool",
-    status: "Shipped",
-    github: "https://github.com/krishnapatel9/multimodalvideocaptions",
-    live: "",
-    description: "AI-driven application that generates synchronized captions from video content. Utilizes Google Gemini Pro for multimodal processing, PyTube for video extraction, and OpenCV for frame analysis.",
-    tags: ["Python", "Google Gemini Pro", "Streamlit", "OpenCV", "PyTube"]
+    description: "Roadside-assistance web app connecting users with motor mechanics. Built the backend features: Supabase authentication, database and real-time location tracking for roadside requests.",
+    tags: ["React", "Vite", "Supabase"]
   },
   {
     id: "chrome-extension",
-    title: "AI Productivity Chrome Extension",
+    title: "AI Summary Chrome Extension",
     status: "Shipped",
     github: "https://github.com/krishnapatel9/AISummaryExtension",
     live: "",
-    description: "AI-powered Chrome extension designed to summarize web content, manage bookmarks, and integrate seamlessly with browser workflows for enhanced daily productivity.",
-    tags: ["JavaScript", "Chrome Extensions API", "OpenAI API", "HTML/CSS"]
+    description: "Summarises any article in three modes (brief, detailed, bullets) with mode-specific prompts, on-demand content-script injection and secure API-key storage.",
+    tags: ["JavaScript", "Manifest V3", "Gemini API"]
+  },
+  {
+    id: "churn",
+    title: "Customer Churn Prediction",
+    status: "Data Science",
+    github: "",
+    live: "",
+    description: "Compared Logistic Regression and Random Forest for telecom churn using a confusion matrix and classification report, plotted feature importance, and deployed the model as an interactive Streamlit app.",
+    tags: ["Python", "Pandas", "Scikit-learn", "Streamlit"]
+  },
+  {
+    id: "segmentation",
+    title: "Customer Segmentation",
+    status: "Data Science",
+    github: "https://github.com/krishnapatel9/MLinternship/tree/main/week18",
+    live: "",
+    notebook: "https://github.com/krishnapatel9/MLinternship/blob/main/week18/week18.ipynb",
+    description: "Grouped customers with K-Means, choosing the number of segments using the elbow method and silhouette scores, and visualised the segments with PCA.",
+    tags: ["Python", "Scikit-learn", "K-Means", "PCA"]
+  },
+  {
+    id: "forecasting",
+    title: "Time-Series Forecasting",
+    status: "Data Science",
+    github: "https://github.com/krishnapatel9/MLinternship/tree/main/week19",
+    live: "",
+    notebook: "https://github.com/krishnapatel9/MLinternship/blob/main/week19/week19.ipynb",
+    description: "Forecast airline passenger demand and compared models: Prophet cut error to MAE 30.8 vs 36.1 for ARIMA.",
+    tags: ["Python", "ARIMA", "Prophet"]
   }
 ];
