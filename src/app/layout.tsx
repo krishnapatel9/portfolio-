@@ -8,7 +8,7 @@ const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jet
 
 export const metadata: Metadata = {
   title: "Krishna Patel — Software Developer (Full-Stack, AI & Data)",
-  description: "Krishna Patel - Software Developer at DecaCorpus building multi-tenant backends, React/Next.js apps, LLM-powered systems and data models with FastAPI, Node.js, TypeScript and PostgreSQL. Parul University 2026 Grad.",
+  description: "Krishna Patel - Software Developer building multi-tenant backends, React/Next.js apps, LLM-powered systems and data models with FastAPI, Node.js, TypeScript and PostgreSQL. Parul University 2026 Grad.",
   keywords: "Krishna Patel, Software Developer, Full-Stack Developer, AI Developer, Data Analyst, FastAPI, Node.js, React, Python, TypeScript, PostgreSQL, Parul University",
   alternates: {
     canonical: "https://krsnaportfolio.vercel.app",

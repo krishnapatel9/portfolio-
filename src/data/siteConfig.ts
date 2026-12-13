@@ -10,7 +10,7 @@ export const siteConfig: SiteConfig = {
   url: "https://krsnaportfolio.vercel.app",
   cpi: "8.21",
   gradYear: "2026",
-  currentRole: "Software Developer @ DecaCorpus",
+  currentRole: "Software Developer",
   internships: "2",
   shippedSystems: "9"
 };

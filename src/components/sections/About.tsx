@@ -13,7 +13,7 @@ export default function About() {
       <div className="grid grid-cols-1 md:grid-cols-[1.3fr_1fr] gap-[50px] mt-10">
         <div className="about-text">
           <p className="text-[15.5px] text-text-dim mb-[18px] max-w-[520px]">
-            <b className="text-text font-semibold">Computer Science</b> graduate from <b className="text-text font-semibold">Parul University</b> (CPI 8.21, 2026), now a <b className="text-text font-semibold">Software Developer at DecaCorpus</b>, focused on <span className="text-accent">system design, full-stack engineering and AI</span>.
+            <b className="text-text font-semibold">Computer Science</b> graduate from <b className="text-text font-semibold">Parul University</b> (CPI 8.21, 2026), a <b className="text-text font-semibold">Software Developer</b> focused on <span className="text-accent">system design, full-stack engineering and AI</span>.
           </p>
           <p className="text-[15.5px] text-text-dim mb-[18px] max-w-[520px]">
             I build <b className="text-text font-semibold">multi-tenant backends</b>, event-driven and pipeline-based systems, and secure APIs — mainly in Python (FastAPI), TypeScript (Node.js) and PostgreSQL — with React/Next.js interfaces, automated tests and CI/CD.
@@ -32,7 +32,7 @@ export default function About() {
         <div className="flex flex-col gap-5">
           <div className="bg-panel border border-panel-border rounded-lg p-6 transition-all duration-200 hover:-translate-y-1 hover:border-accent-dim">
             <div className="font-disp font-semibold text-[16.5px] text-text mb-2">Ships in production</div>
-            <div className="text-[14.5px] text-text-dim leading-[1.6]">Company website, a live real-time app (Timebox), GitLab CI/CD, Keycloak and Vault for an enterprise platform — not just demos.</div>
+            <div className="text-[14.5px] text-text-dim leading-[1.6]">AI agent orchestration, GitLab CI/CD, Keycloak and Vault for an enterprise platform — not just demos.</div>
           </div>
 
           <div className="bg-panel border border-panel-border rounded-lg p-6 transition-all duration-200 hover:-translate-y-1 hover:border-accent-dim">

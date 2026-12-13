@@ -11,7 +11,7 @@ export default function Experience() {
         Experience
       </h2>
       <p className="text-text-dim text-[15px] mb-12 max-w-[500px]">
-        Full-time software development plus internships across AI/ML engineering, DevOps and enterprise integrations.
+        Internships across AI/ML engineering, DevOps and enterprise integrations.
       </p>
 
       <div className="flex flex-col gap-10">

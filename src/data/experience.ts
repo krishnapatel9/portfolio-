@@ -2,22 +2,6 @@ import { Experience } from "@/types";
 
 export const experience: Experience[] = [
   {
-    id: "decacorpus",
-    date: "Oct 2026 — Present",
-    role: "Software Developer",
-    company: "DecaCorpus",
-    location: "Full-time",
-    bullets: [
-      "Website UI/UX: revamped the company website into a React + Tailwind CSS app with a design system, a project intake wizard and a FastAPI backend; responsive from desktop to mobile.",
-      "Timebox: built a real-time two-player escape-room app (React, Fastify, TypeScript) with host and player screens, live SSE updates and WebRTC voice.",
-      "Task Tracker: built an end-to-end task management web app (React, Express, PostgreSQL, Supabase Auth) with MFA, role-based access, notifications and reporting."
-    ],
-    links: [
-      { name: "decacorpus.com", url: "https://www.decacorpus.com/" },
-      { name: "Timebox (live)", url: "https://timebox-silk.vercel.app/" }
-    ]
-  },
-  {
     id: "myonsite",
     date: "Jan 2026 — Jun 2026",
     role: "AI/ML Intern",
