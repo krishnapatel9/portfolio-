@@ -2,7 +2,7 @@ import { SiteConfig } from "@/types";
 
 export const siteConfig: SiteConfig = {
   name: "Krishna Patel",
-  tagline: "Software Developer — Full-Stack, AI & Data",
+  tagline: "Software & AI Developer",
   email: "krishna.patel092004@gmail.com",
   phone: "+91-9773039990",
   github: "https://github.com/krishnapatel9",

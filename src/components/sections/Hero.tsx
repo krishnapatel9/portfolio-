@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { siteConfig } from "@/data/siteConfig";
 
-const roles = ["Software Development Engineer", "Full-Stack Developer", "AI Developer", "Data Analyst"];
+const roles = ["Software Development Engineer", "AI Developer"];
 
 export default function Hero() {
   const [roleText, setRoleText] = useState("");

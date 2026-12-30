@@ -3,9 +3,7 @@ import Icon from "@/components/ui/Icon";
 
 const resumes = [
   { label: "SDE CV", file: "Krishna_Patel_SDE.pdf" },
-  { label: "Full-Stack CV", file: "Krishna_Patel_Full_Stack.pdf" },
-  { label: "AI CV", file: "Krishna_Patel_AI_Developer.pdf" },
-  { label: "Data Analyst CV", file: "Krishna_Patel_Data_Analyst.pdf" }
+  { label: "AI CV", file: "Krishna_Patel_AI_Developer.pdf" }
 ];
 
 export default function Contact() {
@@ -45,7 +43,7 @@ export default function Contact() {
         <div className="md:col-span-2 mt-1.5 bg-gradient-to-br from-[rgba(255,179,0,0.08)] to-transparent border border-accent-dim rounded-lg p-7 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="font-disp font-semibold text-[17px] text-text mb-1">Open to Opportunities</div>
-            <div className="text-[13.5px] text-text-dim">Open to Software Engineer, Full-Stack, AI Developer and Data Analyst roles.</div>
+            <div className="text-[13.5px] text-text-dim">Open to Software Engineer and AI Developer roles.</div>
           </div>
           <div className="flex gap-3 flex-wrap">
             {resumes.map((cv) => (

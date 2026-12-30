@@ -7,21 +7,21 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains-mono" });
 
 export const metadata: Metadata = {
-  title: "Krishna Patel — Software Developer (Full-Stack, AI & Data)",
+  title: "Krishna Patel — Software & AI Developer",
   description: "Krishna Patel - Software Developer building multi-tenant backends, React/Next.js apps, LLM-powered systems and data models with FastAPI, Node.js, TypeScript and PostgreSQL. Parul University 2026 Grad.",
-  keywords: "Krishna Patel, Software Developer, Full-Stack Developer, AI Developer, Data Analyst, FastAPI, Node.js, React, Python, TypeScript, PostgreSQL, Parul University",
+  keywords: "Krishna Patel, Software Developer, AI Developer, FastAPI, Node.js, React, Python, TypeScript, PostgreSQL, Parul University",
   alternates: {
     canonical: "https://krsnaportfolio.vercel.app",
   },
   openGraph: {
     type: "website",
     url: "https://krsnaportfolio.vercel.app",
-    title: "Krishna Patel — Software Developer (Full-Stack, AI & Data)",
+    title: "Krishna Patel — Software & AI Developer",
     description: "I build production web apps, secure backends and LLM-powered systems — FastAPI and Node.js APIs, React/Next.js interfaces, AI agent pipelines and data models.",
   },
   twitter: {
     card: "summary",
-    title: "Krishna Patel — Software Developer (Full-Stack, AI & Data)",
+    title: "Krishna Patel — Software & AI Developer",
     description: "I build production web apps, secure backends and LLM-powered systems — FastAPI and Node.js APIs, React/Next.js interfaces, AI agent pipelines and data models.",
   },
 };
