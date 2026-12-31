@@ -6,27 +6,27 @@ export const projects: Project[] = [
     title: "Verilab — Lab-Report Intake & Review System",
     status: "Shipped",
     github: "https://github.com/krishnapatel9/VeriLab",
-    live: "",
-    description: "Multi-tenant system with 3-role RBAC (uploader, reviewer, doctor), tenant-scoped queries and a swappable OCR layer (strategy pattern). A tamper-evident SHA-256 hash-chained audit log is written in the same DB transaction as each change, with append-only correction history. Covered by 47 pytest tests and 7 Playwright E2E specs (incl. visual regression) on GitHub Actions; deployed with Docker and a Render Blueprint.",
-    tags: ["FastAPI", "React", "TypeScript", "Vite", "Tailwind CSS", "PostgreSQL", "Pytest", "Playwright"]
+    live: "https://verilab.krishna-patel092004.workers.dev",
+    description: "Lab-report review system: OCR extracts the values, a reviewer corrects them, and the doctor sees each result with its verification status. The original reading is never overwritten. Three user roles, tenant-scoped data and a SHA-256 hash-chained audit log saved in the same transaction as each change. Covered by 71 pytest tests. Prototype using synthetic data only.",
+    tags: ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL", "React", "TypeScript", "RapidOCR", "Pytest"]
   },
   {
     id: "leadforge",
-    title: "LeadForge — AI Lead Generation Platform",
+    title: "LeadForge — AI Lead Research & Outreach",
     status: "Shipped",
     github: "https://github.com/krishnapatel9/LeadForge",
-    live: "https://lead-forge-azure.vercel.app/",
-    description: "Staged pipeline (ingest → dedupe → research → score → outreach) modelled as a lead state machine on a 12-table schema, with a dead-letter table. A central LLM client with versioned prompts, JSON-schema output, retries and anti-hallucination rules generates research briefs and cold emails, feeding an explainable, deterministic 5-factor lead-scoring engine.",
-    tags: ["Python", "FastAPI", "async SQLAlchemy", "PostgreSQL", "Next.js", "Gemini 2.5 Flash", "Docker"]
+    live: "https://leadforge-dashboard.krishna-patel092004.workers.dev",
+    description: "Multi-step AI workflow that takes in a sales lead, researches it, scores it, drafts an email and waits for a person to approve it. A state machine blocks out-of-order steps and prevents double sends. One Gemini client handles versioned prompts, JSON output, retries and model fallback, and the workflow stops when there is too little data. Includes role-based access, rate limits and 19 automated tests.",
+    tags: ["TypeScript", "Cloudflare Workers", "Hono", "D1 (SQLite)", "Next.js", "Gemini", "Vitest"]
   },
   {
     id: "docshield",
     title: "DocShield — Compliance Document Tracker",
     status: "Shipped",
     github: "https://github.com/krishnapatel9/compliancedocumenttracker",
-    live: "https://compliancedocumenttracker-frontend-pi.vercel.app/",
-    description: "Document dashboard with CRUD, PDF uploads, JWT auth and Swagger docs. SQL dashboard analytics on PostgreSQL track document status and flag expiring and expired records; shipped as a Dockerized Nginx production build.",
-    tags: ["React", "Node.js", "Express", "Prisma", "PostgreSQL", "SQL", "Docker"]
+    live: "",
+    description: "Compliance document tracker with PDF uploads, search, expiry status and email reminders as documents approach expiry (30, 15 and 7 days, then on expiry). Deleted documents can be restored, and a database trigger blocks changes to the audit log. GitHub Actions runs migrations, tests and the frontend build.",
+    tags: ["React", "Node.js", "Express", "Prisma", "PostgreSQL", "Swagger", "GitHub Actions"]
   },
   {
     id: "video-captioning",
@@ -34,17 +34,17 @@ export const projects: Project[] = [
     status: "Shipped",
     github: "https://github.com/krishnapatel9/multimodalvideocaptions",
     live: "",
-    description: "Multi-stage pipeline (audio → speech-to-text → diarization → vision → LLM restyling → SRT) with retry/backoff. Combines speech recognition, speaker diarization, image captioning and object detection into styled SRT subtitles, with quality metrics (audio SNR, blur, readability).",
-    tags: ["Python", "Whisper", "pyannote", "BLIP", "YOLOv8", "Hugging Face", "Gradio"]
+    description: "Pipeline that transcribes a video, describes its frames and detects objects, then uses an LLM to rewrite the captions in one of five styles and export SRT subtitles. Reports audio quality, blur and readability.",
+    tags: ["Python", "Whisper", "BLIP", "YOLOv8", "Hugging Face", "Gradio"]
   },
   {
     id: "riderescue",
     title: "Ride Rescue — Motor Mechanic Web App",
     status: "Final-Year Project",
-    github: "",
+    github: "https://github.com/krishnapatel9/RideRescue",
     live: "https://ride-rescue-updated.vercel.app/",
-    description: "Roadside-assistance web app connecting users with motor mechanics. Built the backend features: Supabase authentication, database and real-time location tracking for roadside requests.",
-    tags: ["React", "Vite", "Supabase"]
+    description: "Roadside-assistance web app that connects drivers with nearby mechanics. Includes Supabase sign-in and database, location detection, vehicle records and a fuel tracker.",
+    tags: ["Next.js", "TypeScript", "Supabase"]
   },
   {
     id: "chrome-extension",
@@ -52,17 +52,17 @@ export const projects: Project[] = [
     status: "Shipped",
     github: "https://github.com/krishnapatel9/AISummaryExtension",
     live: "",
-    description: "Summarises any article in three modes (brief, detailed, bullets) with mode-specific prompts, on-demand content-script injection and secure API-key storage.",
+    description: "Summarises any article in three modes: brief, detailed or bullet points. Each mode has its own prompt, and the user supplies their own Gemini API key.",
     tags: ["JavaScript", "Manifest V3", "Gemini API"]
   },
   {
     id: "churn",
     title: "Customer Churn Prediction",
     status: "Data Science",
-    github: "",
+    github: "https://github.com/krishnapatel9/CustomerChurnPrediction",
     live: "",
-    description: "Compared Logistic Regression and Random Forest for telecom churn using a confusion matrix and classification report, plotted feature importance, and deployed the model as an interactive Streamlit app.",
-    tags: ["Python", "Pandas", "Scikit-learn", "Streamlit"]
+    description: "Compared Logistic Regression and Random Forest for predicting customer churn, using a confusion matrix, classification report and feature importance.",
+    tags: ["Python", "Pandas", "Scikit-learn"]
   },
   {
     id: "segmentation",

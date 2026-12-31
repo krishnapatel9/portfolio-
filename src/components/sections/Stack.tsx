@@ -15,7 +15,7 @@ export default function Stack() {
     {
       title: "BACKEND & APIs",
       icon: "⚡ ",
-      items: ["FastAPI", "Node.js", "Express", "Fastify", "REST APIs", "WebSockets/SSE", "Pydantic", "Swagger/OpenAPI"]
+      items: ["FastAPI", "Node.js", "Express", "Fastify", "Hono", "REST APIs", "WebSockets/SSE", "Pydantic", "Swagger/OpenAPI"]
     },
     {
       title: "SYSTEM DESIGN",
@@ -45,7 +45,7 @@ export default function Stack() {
     {
       title: "DEVOPS & SECURITY",
       icon: "🔐 ",
-      items: ["Docker", "GitLab CI/CD", "GitHub Actions", "Pytest", "Playwright", "JWT", "OAuth 2.0", "Keycloak", "Vault", "Vercel", "Render", "Git"]
+      items: ["Docker", "GitLab CI/CD", "GitHub Actions", "Pytest", "Vitest", "Playwright", "JWT", "OAuth 2.0", "Keycloak", "Vault", "Vercel", "Render", "Cloudflare Workers", "Git"]
     },
     {
       title: "CORE CS",

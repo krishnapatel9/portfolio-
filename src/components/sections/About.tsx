@@ -37,7 +37,7 @@ export default function About() {
 
           <div className="bg-panel border border-panel-border rounded-lg p-6 transition-all duration-200 hover:-translate-y-1 hover:border-accent-dim">
             <div className="font-disp font-semibold text-[16.5px] text-text mb-2">Tested & designed</div>
-            <div className="text-[14.5px] text-text-dim leading-[1.6]">RBAC, multi-tenancy, state machines and hash-chained audit logs, covered by pytest and Playwright suites on CI.</div>
+            <div className="text-[14.5px] text-text-dim leading-[1.6]">RBAC, multi-tenancy, state machines and hash-chained audit logs, covered by automated tests.</div>
           </div>
 
           <div className="bg-panel border border-panel-border rounded-lg p-6 transition-all duration-200 hover:-translate-y-1 hover:border-accent-dim">
