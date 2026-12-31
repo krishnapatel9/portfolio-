@@ -63,25 +63,5 @@ export const projects: Project[] = [
     live: "",
     description: "Compared Logistic Regression and Random Forest for predicting customer churn, using a confusion matrix, classification report and feature importance.",
     tags: ["Python", "Pandas", "Scikit-learn"]
-  },
-  {
-    id: "segmentation",
-    title: "Customer Segmentation",
-    status: "Data Science",
-    github: "https://github.com/krishnapatel9/MLinternship/tree/main/week18",
-    live: "",
-    notebook: "https://github.com/krishnapatel9/MLinternship/blob/main/week18/week18.ipynb",
-    description: "Grouped customers with K-Means, choosing the number of segments using the elbow method and silhouette scores, and visualised the segments with PCA.",
-    tags: ["Python", "Scikit-learn", "K-Means", "PCA"]
-  },
-  {
-    id: "forecasting",
-    title: "Time-Series Forecasting",
-    status: "Data Science",
-    github: "https://github.com/krishnapatel9/MLinternship/tree/main/week19",
-    live: "",
-    notebook: "https://github.com/krishnapatel9/MLinternship/blob/main/week19/week19.ipynb",
-    description: "Forecast airline passenger demand and compared models: Prophet cut error to MAE 30.8 vs 36.1 for ARIMA.",
-    tags: ["Python", "ARIMA", "Prophet"]
   }
 ];
