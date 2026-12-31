@@ -40,7 +40,7 @@ export default function Stack() {
     {
       title: "DATA ANALYSIS",
       icon: "📊 ",
-      items: ["Pandas", "NumPy", "Excel", "Power BI (basic)", "Google Sheets", "Matplotlib", "Seaborn", "Streamlit", "Jupyter", "EDA", "Regression", "Classification", "Clustering", "Forecasting"]
+      items: ["Pandas", "NumPy", "Excel", "Power BI (basic)", "Google Sheets", "Matplotlib", "Seaborn", "Streamlit", "Jupyter", "EDA", "Regression", "Classification"]
     },
     {
       title: "DEVOPS & SECURITY",
